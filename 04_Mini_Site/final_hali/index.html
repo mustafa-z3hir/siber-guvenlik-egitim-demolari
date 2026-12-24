@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Güvenli İnternet Rehberi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <p class="tag">Sanal Alemde Kendini Koru</p>
+      <h1>Güvenli İnternet Rehberi</h1>
+      <p class="lead">Siber güvenlikte en güçlü koruma bilinçtir.</p>
+      <div class="actions">
+        <button onclick="guvenlikIpuclari()">Güvenlik İpucu Göster</button>
+        <a class="ghost" href="#kurallar">Kurallara Git</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="kurallar">
+    <section class="grid">
+      <article class="card">
+        <h2>Şifreni Kimseyle Paylaşma</h2>
+        <p>Şifren ve doğrulama kodların sadece sana aittir.</p>
+      </article>
+      <article class="card">
+        <h2>2FA Kullan</h2>
+        <p>İki aşamalı doğrulama hesabına ek koruma ekler.</p>
+      </article>
+      <article class="card">
+        <h2>Şüpheli Linke Tıklama</h2>
+        <p>Bedava ödül, acil uyarı ve garip bağlantılar riskli olabilir.</p>
+      </article>
+      <article class="card">
+        <h2>Bilinmeyen USB Takma</h2>
+        <p>Tanımadığın USB ve dosyalar cihazında istenmeyen işlemler başlatabilir.</p>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>Phishing Nedir?</h2>
+      <p>Phishing, seni kandırarak şifreni, doğrulama kodunu veya kişisel bilgini almaya çalışan saldırı türüdür.</p>
+      <ul>
+        <li>"Hesabın kapanacak" mesajlarına dikkat et.</li>
+        <li>Önce alan adını kontrol et.</li>
+        <li>Resmi uygulama dışındaki sayfalarda giriş yapma.</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Yazılımda Öğrendiğimiz Temeller</h2>
+      <div class="code">
+        <pre><code>let sifreDogruMu = true;
+
+if (sifreDogruMu) {
+  console.log("Giriş başarılı");
+} else {
+  console.log("Şifre hatalı");
+}</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Hazırlayan: Mustafa - Siber Güvenlik Farkındalığı ve Yazılıma İlk Adım</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

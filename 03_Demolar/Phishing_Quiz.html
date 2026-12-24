@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phishing Mini Quiz</title>
+<style>
+body{font-family:Segoe UI,Arial,sans-serif;margin:0;background:#091221;color:#fff}
+.wrap{max-width:980px;margin:0 auto;padding:32px}
+h1{font-size:46px;margin:0 0 10px}
+.sub{opacity:.8;margin-bottom:28px}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:22px;margin-bottom:18px}
+.q{font-size:24px;font-weight:700;margin-bottom:14px}
+.btns{display:grid;gap:12px}
+button{padding:16px;border-radius:14px;border:none;font-size:18px;font-weight:700;cursor:pointer}
+button:hover{transform:translateY(-1px)}
+.good{background:#13d794;color:#032014}
+.bad{background:#ff6f6f;color:#2b0000}
+.neutral{background:#d8e6ff;color:#0d2248}
+.result{margin-top:12px;padding:14px 16px;border-radius:12px;display:none;font-size:18px;line-height:1.5}
+.footer{margin-top:24px;font-size:20px;opacity:.85}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Phishing Mini Quiz</h1>
+  <div class="sub">Öğrencilere sırayla sor. Cevabı birlikte konuş. Sonra butona bas.</div>
+
+  <div class="card">
+    <div class="q">1) Hangisi daha güvenilir görünüyor?</div>
+    <div class="btns">
+      <button class="bad" onclick="show(this,'r1','Yanlış. instagram-giris-guvenlik-onay.com resmi gibi görünse de alan adı garip.')">instagram-giris-guvenlik-onay.com</button>
+      <button class="good" onclick="show(this,'r1','Doğru. Resmi alan adını kontrol etmek kritik.')">instagram.com</button>
+    </div>
+    <div class="result" id="r1"></div>
+  </div>
+
+  <div class="card">
+    <div class="q">2) Sana "Hesabın kapanacak, hemen tıkla" diye mesaj geldi. Ne yaparsın?</div>
+    <div class="btns">
+      <button class="bad" onclick="show(this,'r2','Yanlış. Korkutarak acele ettiren mesajlar phishing belirtisidir.')">Hemen linke tıklarım</button>
+      <button class="good" onclick="show(this,'r2','Doğru. Resmi uygulamadan veya resmi siteden kontrol etmek gerekir.')">Önce linki ve göndereni kontrol ederim</button>
+    </div>
+    <div class="result" id="r2"></div>
+  </div>
+
+  <div class="card">
+    <div class="q">3) Doğrulama kodu (2FA kodu) kimle paylaşılır?</div>
+    <div class="btns">
+      <button class="bad" onclick="show(this,'r3','Yanlış. 2FA kodu da şifre kadar özeldir.')">Arkadaşımla</button>
+      <button class="bad" onclick="show(this,'r3','Yanlış. Kodu isteyen sahte destek hesabı olabilir.')">DM atan destek hesabıyla</button>
+      <button class="good" onclick="show(this,'r3','Doğru. 2FA kodu kimseyle paylaşılmaz.')">Hiç kimseyle</button>
+    </div>
+    <div class="result" id="r3"></div>
+  </div>
+
+  <div class="card">
+    <div class="q">4) Bilinmeyen USB cihazı buldun. En doğru davranış nedir?</div>
+    <div class="btns">
+      <button class="bad" onclick="show(this,'r4','Yanlış. Merak etmek risklidir.')">Merak edip hemen takarım</button>
+      <button class="good" onclick="show(this,'r4','Doğru. Bilinmeyen USB cihazı kullanılmamalı, gerekiyorsa yetkili birine teslim edilmeli.')">Takmam, yetkili birine veririm</button>
+    </div>
+    <div class="result" id="r4"></div>
+  </div>
+
+  <div class="footer">Mesaj: Şüpheli linke tıklama, 2FA kodunu paylaşma, bilinmeyen USB takma.</div>
+</div>
+<script>
+function show(btn,id,text){
+  const el = document.getElementById(id);
+  el.style.display='block';
+  el.textContent = text;
+  el.style.background = btn.classList.contains('good') ? 'rgba(19,215,148,.15)' : 'rgba(255,111,111,.18)';
+  el.style.border = btn.classList.contains('good') ? '1px solid #13d794' : '1px solid #ff6f6f';
+}
+</script>
+</body>
+</html>
